@@ -3,10 +3,7 @@
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 ![Java 17](https://img.shields.io/badge/Java-17-orange.svg)
 
-**An AI-integrated fork of [OpenRocket](https://openrocket.info/)** - the free, fully-featured
-model-rocket simulator - with a built-in **MCP (Model Context Protocol) bridge** so AI agents like
-**Claude Code** can design, simulate, analyse, optimise, screenshot and *fly* your rockets, live,
-right inside the app.
+**AI MCP to let ai design and simulate on open rocket**
 
 It's the same OpenRocket you know (same GPLv3 license, same engine), plus a port the AI connects to.
 
