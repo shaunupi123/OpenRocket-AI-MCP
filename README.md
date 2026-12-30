@@ -101,8 +101,13 @@ CI builds installers for macOS/Windows/Linux on every `v*` tag - see
 ## 📜 License & credits
 
 OpenRocket-AI is licensed under the **GNU GPL v3**, the same as upstream OpenRocket. All credit for
-the simulator goes to the OpenRocket project and its contributors. The original project README is
-preserved at [`README-OpenRocket-upstream.md`](README-OpenRocket-upstream.md).
+the simulator goes to the OpenRocket project and its contributors. Credit for the AI/MCP fork goes
+to [Momin010/OpenRocket-AI-MCP](https://github.com/Momin010/OpenRocket-AI-MCP), whose AI bridge,
+MCP tools, and project documentation this project builds on.
 
+The original project README is preserved at
+[`README-OpenRocket-upstream.md`](README-OpenRocket-upstream.md).
+
+- Original AI/MCP fork: https://github.com/Momin010/OpenRocket-AI-MCP
 - Upstream: https://github.com/openrocket/openrocket
 - OpenRocket website & docs: https://openrocket.info/ · https://openrocket.readthedocs.io/

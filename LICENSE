@@ -1,4 +1,17 @@
-OpenRocket - A model rocket simulator
+OpenRocket-AI-MCP
+
+This project is derived from OpenRocket, a model rocket simulator
+originally developed by Sampo Niskanen and contributors.
+
+The AI/MCP integration was originated by Momin010:
+https://github.com/Momin010/OpenRocket-AI-MCP
+
+This fork is maintained at:
+https://github.com/shaunupi123/OpenRocket-AI-MCP
+
+The work is distributed under the GNU General Public License v3 or later,
+as required by the upstream GPLv3 codebase. Attribution information is
+preserved in NOTICE.md.
 
 Copyright (C) 2007-2025 Sampo Niskanen and others
 
